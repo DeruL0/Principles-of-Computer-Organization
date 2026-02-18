@@ -1,0 +1,22 @@
+# Vivado backup files
+*.backup.jou
+vivado.jou
+vivado_pid*.str
+
+# Vivado generated files
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Vivado project files
+*.xpr
+*.cr1
+
+# Generated directories
+.cache/

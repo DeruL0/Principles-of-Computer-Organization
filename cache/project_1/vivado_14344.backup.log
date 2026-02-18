@@ -1,0 +1,194 @@
+#-----------------------------------------------------------
+# Vivado v2022.2.2 (64-bit)
+# SW Build 3788238 on Tue Feb 21 20:00:34 MST 2023
+# IP Build 3783773 on Tue Feb 21 23:41:56 MST 2023
+# Start of session at: Sat Jun 17 20:13:21 2023
+# Process ID: 14344
+# Current directory: E:/Verilog/Cache/project_1
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent25116 E:\Verilog\Cache\project_1\project_1.xpr
+# Log file: E:/Verilog/Cache/project_1/vivado.log
+# Journal file: E:/Verilog/Cache/project_1\vivado.jou
+# Running On: DESKTOP-198QGJC, OS: Windows, CPU Frequency: 3294 MHz, CPU Physical cores: 12, Host memory: 17024 MB
+#-----------------------------------------------------------
+start_gui
+open_project E:/Verilog/Cache/project_1/project_1.xpr
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.0 available at E:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.0/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.0 available at E:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.0/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.0 available at E:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es:part0:1.2 available at E:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/es/1.2/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es_revb:part0:1.0 available at E:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120_revb/es/1.0/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180_es:part0:1.0 available at E:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/es/1.0/board.xml as part xcvp1802-lsvc4072-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at E:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at E:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:2.0 available at E:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670/2.0/board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at E:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'E:/Xilinx/Vivado/2022.2/data/ip'.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2/blk_mem_gen_2.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2/blk_mem_gen_2_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2/blk_mem_gen_2_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2/blk_mem_gen_2_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2/blk_mem_gen_2_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_1' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_1/blk_mem_gen_2_1.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_1' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_1/blk_mem_gen_2_1_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_1' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_1/blk_mem_gen_2_1_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_1' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_1/blk_mem_gen_2_1_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_1' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_1/blk_mem_gen_2_1_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_2/blk_mem_gen_2_2.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_2/blk_mem_gen_2_2_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_2/blk_mem_gen_2_2_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_2/blk_mem_gen_2_2_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_2/blk_mem_gen_2_2_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_3/blk_mem_gen_2_3.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_3/blk_mem_gen_2_3_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_3/blk_mem_gen_2_3_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_3/blk_mem_gen_2_3_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_3/blk_mem_gen_2_3_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3/blk_mem_gen_3.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3/blk_mem_gen_3_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3/blk_mem_gen_3_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3/blk_mem_gen_3_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3/blk_mem_gen_3_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_1' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_1/blk_mem_gen_3_1.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_1' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_1/blk_mem_gen_3_1_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_1' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_1/blk_mem_gen_3_1_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_1' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_1/blk_mem_gen_3_1_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_1' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_1/blk_mem_gen_3_1_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_2/blk_mem_gen_3_2.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_2/blk_mem_gen_3_2_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_2/blk_mem_gen_3_2_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_2/blk_mem_gen_3_2_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_2/blk_mem_gen_3_2_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_3/blk_mem_gen_3_3.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_3/blk_mem_gen_3_3_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_3/blk_mem_gen_3_3_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_3/blk_mem_gen_3_3_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_3/blk_mem_gen_3_3_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'direct_tag' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_tag/direct_tag.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'direct_tag' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_tag/direct_tag_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'direct_tag' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_tag/direct_tag_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'direct_tag' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_tag/direct_tag_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'direct_tag' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_tag/direct_tag_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'direct_addr' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_addr/direct_addr.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'direct_addr' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_addr/direct_addr_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'direct_addr' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_addr/direct_addr_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'direct_addr' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_addr/direct_addr_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'direct_addr' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_addr/direct_addr_sim_netlist.vhdl'. Please regenerate to continue.
+open_project: Time (s): cpu = 00:00:05 ; elapsed = 00:00:08 . Memory (MB): peak = 2260.688 ; gain = 292.531
+update_compile_order -fileset sources_1
+reset_run direct_tag_synth_1
+reset_run direct_addr_synth_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'testbench'
+WARNING: [Vivado 12-13277] Compiled library path does not exist: ''
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'E:/Xilinx/Vivado/2022.2/tps/boost_1_72_0'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'E:/Xilinx/Vivado/2022.2/data/xsim/xsim.ini' copied to run dir:'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'testbench' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim/blk_mem_gen_2.mif'
+INFO: [SIM-utils-43] Exported 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim/four_way_four_tag_1.coe'
+INFO: [SIM-utils-43] Exported 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim/blk_mem_gen_2_1.mif'
+INFO: [SIM-utils-43] Exported 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim/four_way_four_tag_2.coe'
+INFO: [SIM-utils-43] Exported 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim/blk_mem_gen_2_2.mif'
+INFO: [SIM-utils-43] Exported 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim/four_way_four_tag_3.coe'
+INFO: [SIM-utils-43] Exported 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim/blk_mem_gen_2_3.mif'
+INFO: [SIM-utils-43] Exported 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim/four_way_four_tag_4.coe'
+INFO: [SIM-utils-43] Exported 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim/blk_mem_gen_3.mif'
+INFO: [SIM-utils-43] Exported 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim/four_way_four_data_1.coe'
+INFO: [SIM-utils-43] Exported 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim/blk_mem_gen_3_1.mif'
+INFO: [SIM-utils-43] Exported 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim/four_way_four_data_2.coe'
+INFO: [SIM-utils-43] Exported 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim/blk_mem_gen_3_2.mif'
+INFO: [SIM-utils-43] Exported 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim/four_way_four_data_3.coe'
+INFO: [SIM-utils-43] Exported 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim/blk_mem_gen_3_3.mif'
+INFO: [SIM-utils-43] Exported 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim/four_way_four_data_4.coe'
+INFO: [SIM-utils-43] Exported 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim/direct_addr.mif'
+INFO: [SIM-utils-43] Exported 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim/direct_data.coe'
+INFO: [SIM-utils-43] Exported 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim/direct_tag.mif'
+INFO: [SIM-utils-43] Exported 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim/direct_tag.coe'
+INFO: [SIM-utils-43] Exported 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim/direct_data.coe'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj testbench_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_addr/sim/direct_addr.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module direct_addr
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_tag/sim/direct_tag.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module direct_tag
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Verilog/Cache/project_1/project_1.srcs/sources_1/new/cache-direct.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cachedirect
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Verilog/Cache/project_1/project_1.srcs/sim_1/new/testbench.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module testbench
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L blk_mem_gen_v8_4_5 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot testbench_behav xil_defaultlib.testbench xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2022.2.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: E:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L blk_mem_gen_v8_4_5 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot testbench_behav xil_defaultlib.testbench xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 10 differs from formal bit length 12 for port 'miss_cnt' [E:/Verilog/Cache/project_1/project_1.srcs/sim_1/new/testbench.v:411]
+WARNING: [VRFC 10-3091] actual bit length 10 differs from formal bit length 12 for port 'success_cnt' [E:/Verilog/Cache/project_1/project_1.srcs/sim_1/new/testbench.v:412]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 1 for port 'ena' [E:/Verilog/Cache/project_1/project_1.srcs/sources_1/new/cache-direct.v:97]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 1 for port 'wea' [E:/Verilog/Cache/project_1/project_1.srcs/sources_1/new/cache-direct.v:98]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 1 for port 'ena' [E:/Verilog/Cache/project_1/project_1.srcs/sources_1/new/cache-direct.v:104]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 1 for port 'wea' [E:/Verilog/Cache/project_1/project_1.srcs/sources_1/new/cache-direct.v:105]
+WARNING: [VRFC 10-5021] port 'dina' is not connected on this instance [E:/Verilog/Cache/project_1/project_1.srcs/sources_1/new/cache-direct.v:93]
+WARNING: [VRFC 10-5021] port 'dina' is not connected on this instance [E:/Verilog/Cache/project_1/project_1.srcs/sources_1/new/cache-direct.v:100]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module blk_mem_gen_v8_4_5.blk_mem_gen_v8_4_5_output_stage(...
+Compiling module blk_mem_gen_v8_4_5.blk_mem_gen_v8_4_5_softecc_outpu...
+Compiling module blk_mem_gen_v8_4_5.blk_mem_gen_v8_4_5_mem_module(C_...
+Compiling module blk_mem_gen_v8_4_5.blk_mem_gen_v8_4_5(C_ELABORATION...
+Compiling module xil_defaultlib.direct_tag
+Compiling module blk_mem_gen_v8_4_5.blk_mem_gen_v8_4_5_output_stage(...
+Compiling module blk_mem_gen_v8_4_5.blk_mem_gen_v8_4_5_softecc_outpu...
+Compiling module blk_mem_gen_v8_4_5.blk_mem_gen_v8_4_5_mem_module(C_...
+Compiling module blk_mem_gen_v8_4_5.blk_mem_gen_v8_4_5(C_ELABORATION...
+Compiling module xil_defaultlib.direct_addr
+Compiling module xil_defaultlib.cachedirect
+Compiling module xil_defaultlib.testbench
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot testbench_behav
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:08 . Memory (MB): peak = 2306.773 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '8' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'E:/Verilog/Cache/project_1/project_1.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "testbench_behav -key {Behavioral:sim_1:Functional:testbench} -tclbatch {testbench.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source testbench.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+ Block Memory Generator module loading initial data...
+ Block Memory Generator data initialization complete.
+Block Memory Generator module testbench.directcache.tag.inst.\native_mem_module.blk_mem_gen_v8_4_5_inst  is using a behavioral model for simulation which will not precisely model memory collision behavior.
+ Block Memory Generator module loading initial data...
+ Block Memory Generator data initialization complete.
+Block Memory Generator module testbench.directcache.address.inst.\native_mem_module.blk_mem_gen_v8_4_5_inst  is using a behavioral model for simulation which will not precisely model memory collision behavior.
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'testbench_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:02 ; elapsed = 00:00:15 . Memory (MB): peak = 2352.738 ; gain = 53.312
+The simulator has terminated in an unexpected manner with exit code 1073807364.  Please review the simulation log (xsim.log) for details.

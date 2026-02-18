@@ -1,0 +1,83 @@
+#-----------------------------------------------------------
+# Vivado v2022.2.2 (64-bit)
+# SW Build 3788238 on Tue Feb 21 20:00:34 MST 2023
+# IP Build 3783773 on Tue Feb 21 23:41:56 MST 2023
+# Start of session at: Sat Jun 17 18:44:00 2023
+# Process ID: 18356
+# Current directory: E:/Verilog/Cache/project_1
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent15864 E:\Verilog\Cache\project_1\project_1.xpr
+# Log file: E:/Verilog/Cache/project_1/vivado.log
+# Journal file: E:/Verilog/Cache/project_1\vivado.jou
+# Running On: DESKTOP-198QGJC, OS: Windows, CPU Frequency: 3294 MHz, CPU Physical cores: 12, Host memory: 17024 MB
+#-----------------------------------------------------------
+start_gui
+open_project E:/Verilog/Cache/project_1/project_1.xpr
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es:part0:1.0 available at E:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_a/1.0/board.xml as part xcve2802-vsvh1760-2lp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vek280_es_revb:part0:1.0 available at E:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vek280/es/rev_b/1.0/board.xml as part xcve2802-vsvh1760-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vhk158_es:part0:1.0 available at E:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vhk158/es/1.0/board.xml as part xcvh1582-vsva3697-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es:part0:1.2 available at E:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/es/1.2/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es_revb:part0:1.0 available at E:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120_revb/es/1.0/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk180_es:part0:1.0 available at E:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk180/es/1.0/board.xml as part xcvp1802-lsvc4072-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at E:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at E:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:2.0 available at E:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670/2.0/board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at E:/Xilinx/Vivado/2022.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'E:/Xilinx/Vivado/2022.2/data/ip'.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2/blk_mem_gen_2.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2/blk_mem_gen_2_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2/blk_mem_gen_2_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2/blk_mem_gen_2_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2/blk_mem_gen_2_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_1' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_1/blk_mem_gen_2_1.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_1' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_1/blk_mem_gen_2_1_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_1' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_1/blk_mem_gen_2_1_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_1' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_1/blk_mem_gen_2_1_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_1' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_1/blk_mem_gen_2_1_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_2/blk_mem_gen_2_2.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_2/blk_mem_gen_2_2_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_2/blk_mem_gen_2_2_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_2/blk_mem_gen_2_2_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_2/blk_mem_gen_2_2_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_3/blk_mem_gen_2_3.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_3/blk_mem_gen_2_3_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_3/blk_mem_gen_2_3_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_3/blk_mem_gen_2_3_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_2_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_2_3/blk_mem_gen_2_3_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3/blk_mem_gen_3.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3/blk_mem_gen_3_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3/blk_mem_gen_3_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3/blk_mem_gen_3_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3/blk_mem_gen_3_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_1' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_1/blk_mem_gen_3_1.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_1' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_1/blk_mem_gen_3_1_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_1' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_1/blk_mem_gen_3_1_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_1' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_1/blk_mem_gen_3_1_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_1' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_1/blk_mem_gen_3_1_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_2/blk_mem_gen_3_2.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_2/blk_mem_gen_3_2_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_2/blk_mem_gen_3_2_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_2/blk_mem_gen_3_2_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_2' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_2/blk_mem_gen_3_2_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_3/blk_mem_gen_3_3.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_3/blk_mem_gen_3_3_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_3/blk_mem_gen_3_3_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_3/blk_mem_gen_3_3_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'blk_mem_gen_3_3' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/blk_mem_gen_3_3/blk_mem_gen_3_3_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'direct_tag' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_tag/direct_tag.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'direct_tag' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_tag/direct_tag_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'direct_tag' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_tag/direct_tag_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'direct_tag' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_tag/direct_tag_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'direct_tag' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_tag/direct_tag_sim_netlist.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'direct_addr' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_addr/direct_addr.dcp'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'direct_addr' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_addr/direct_addr_stub.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'direct_addr' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_addr/direct_addr_stub.vhdl'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'direct_addr' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_addr/direct_addr_sim_netlist.v'. Please regenerate to continue.
+WARNING: [IP_Flow 19-3664] IP 'direct_addr' generated file not found 'e:/Verilog/Cache/project_1/project_1.gen/sources_1/ip/direct_addr/direct_addr_sim_netlist.vhdl'. Please regenerate to continue.
+open_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:09 . Memory (MB): peak = 2265.438 ; gain = 290.195
+update_compile_order -fileset sources_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Sat Jun 17 18:54:47 2023...
